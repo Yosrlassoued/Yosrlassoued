@@ -1,4 +1,4 @@
-# Hi there! I'm Yosr Lassoued 👋💖
+# Hi there! I'm Yosr Lassoued 👋
 
 A final-year Computer Science Engineering student with a love for data (and a little chaos 😅)  
 
