@@ -16,5 +16,5 @@ Here’s a bit about me in **human, bullet-point form**:
 
 💌 **Let’s connect**  
 - LinkedIn: [link](https://www.linkedin.com/in/yosr-lassoued-8b1233228/)
-- Email: (lasouedyosr@gmail.com)
+- Email: lasouedyosr@gmail.com
 
